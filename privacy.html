@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy Policy — PawGuard AI</title>
+  <style>
+    :root { --primary:#0F766E; --primary-dark:#0B5D54; --bg:#F8FAF9; --card:#FFFFFF; --text:#111827; --muted:#4B5563; --border:#E5E7EB; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.68; }
+    nav { background:var(--primary-dark); padding:14px 20px; }
+    nav a { color:#fff; text-decoration:none; font-weight:600; margin-right:18px; font-size:.95rem; }
+    main { max-width:820px; margin:28px auto 56px; padding:0 18px; }
+    article { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:28px; }
+    h1 { margin-top:0; color:var(--primary-dark); }
+    h2 { margin-top:26px; font-size:1.2rem; color:var(--primary-dark); }
+    .meta { color:var(--muted); font-size:.92rem; margin-bottom:18px; }
+    ul { padding-left:20px; }
+    li { margin-bottom:6px; }
+    footer { text-align:center; color:var(--muted); font-size:.88rem; padding:18px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="./index.html">PawGuard AI</a>
+    <a href="./privacy.html">Privacy</a>
+    <a href="./terms.html">Terms</a>
+    <a href="./support.html">Support</a>
+    <a href="./delete-account.html">Delete Account</a>
+  </nav>
+  <main>
+    <article>
+      <h1>Privacy Policy for PawGuard AI</h1>
+      <p class="meta"><strong>Effective Date:</strong> December 13, 2026 &nbsp;·&nbsp; <strong>Last Updated:</strong> December 13, 2026<br>
+      <strong>Operator:</strong> Sultan Khan (PawGuard AI) &nbsp;·&nbsp; <strong>Contact:</strong> <a href="mailto:khansultan1@gmail.com">khansultan1@gmail.com</a></p>
+
+      <p>PawGuard AI ("PawGuard AI," "we," "us," or "our"), operated by <strong>Sultan Khan</strong>, respects your privacy. This Privacy Policy explains how we collect, use, share, and protect information when you use the PawGuard AI mobile application (the "App") and our support pages.</p>
+
+      <h2>1. Privacy-First Summary</h2>
+      <ul>
+        <li><strong>Guest Use Supported:</strong> You can use core pet food scanning, toxicity checks, and local care tracking without creating an email account.</li>
+        <li><strong>Optional Account Linking:</strong> You may optionally sign in with Google or Apple to back up household snapshots, invite caregivers, or recover purchases across devices.</li>
+        <li><strong>No Cross-App Tracking or Data Sales:</strong> We do not sell your personal data, and we do not track you across third-party apps or websites for targeted advertising.</li>
+        <li><strong>Full Control:</strong> You can permanently delete your account and cloud data directly in the App (<strong>Pets / Account → Delete Account &amp; All Data</strong>).</li>
+      </ul>
+
+      <h2>2. Information We Collect</h2>
+      <h3>A. Pet Profiles, Care Planner &amp; Health Records</h3>
+      <p>You may enter pet details (name, species — dog, cat, or bird — breed, weight, age/birthday, sex, spay/neuter status, allergies, medical/dietary conditions, saved brands, pantry bags, care tasks, reminders, wellbeing notes, and optional document/photo attachments).</p>
+      <p>Local pet photos and imported PDF/image attachments are stored privately on your device. When you sign in or use cloud sync/household snapshots, structured profile and care metadata is stored in Supabase under Row-Level Security (RLS) so only authorized household members can access it. Local file paths are excluded from cloud snapshots.</p>
+
+      <h3>B. Camera, Barcodes &amp; Vision AI Photos</h3>
+      <ul>
+        <li><strong>On-Device Barcode &amp; OCR Scanning:</strong> Barcode reading and on-device ingredient OCR run locally on your device. Only the scanned UPC/EAN digits are sent to look up public product data.</li>
+        <li><strong>Cloud Vision AI Photo Analysis:</strong> Only when you explicitly trigger a Vision AI photo check (<em>Snap Label</em> or <em>Snap Food/Plant</em>), the selected image is transmitted over HTTPS to our Supabase Edge Function and processed by the Google Gemini API solely to extract ingredients or return a pet safety assessment.</li>
+        <li>We do not store your Vision AI photos on our servers or link them to your real-world identity.</li>
+      </ul>
+
+      <h3>C. Account &amp; Authentication Data</h3>
+      <p>Authentication sessions are stored in platform secure storage (iOS Keychain / Android Encrypted Storage). If you use guest mode, we generate a random anonymous user ID (UUID). If you choose to sign in with Google or Apple, we receive only the account identifier and email address provided by that provider for account recovery, household sharing, and subscription ownership verification.</p>
+
+      <h3>D. In-App Purchase &amp; Subscription Records</h3>
+      <p>Payments are processed exclusively by <strong>Apple App Store</strong> or <strong>Google Play</strong>. We never receive your payment card details. To verify and maintain your <strong>PawGuard Pro</strong> entitlement, we store your user ID, subscription status, product ID, expiration date, and store transaction/purchase tokens verified directly with Apple and Google servers.</p>
+
+      <h3>E. Notifications &amp; Usage Quotas</h3>
+      <p>Care and pantry reminders are scheduled locally on your device. If recall alerts are enabled, we store your monitored brand names and, where push transport is configured, a device push token. We also store a daily numeric counter of Vision AI calls tied to your user ID to prevent abuse and enforce free-tier limits.</p>
+
+      <h2>3. How We Use Information</h2>
+      <ul>
+        <li>Provide personalized 0–100 pet food ingredient screening, allergen/clinical warnings, WSAVA calorie targets, pantry tracking, care schedules, and toxicity references.</li>
+        <li>Process barcode lookups and user-initiated Vision AI photo analyses.</li>
+        <li>Check official US openFDA, UK FSA, and Canada CFIA pet food recall feeds against your saved brands.</li>
+        <li>Verify PawGuard Pro entitlements directly with Apple App Store and Google Play.</li>
+        <li>Maintain security, enforce fair usage quotas, and respond to support requests.</li>
+      </ul>
+
+      <h2>4. Third-Party Service Providers &amp; External Links</h2>
+      <ul>
+        <li><strong>Supabase:</strong> Authentication, PostgreSQL database with Row-Level Security, and Edge Functions encrypted in transit (TLS) and at rest.</li>
+        <li><strong>Google Gemini API:</strong> Processes user-submitted Vision AI photos on demand to return ingredient OCR or pet toxicity guidance.</li>
+        <li><strong>Public Product &amp; Recall Databases:</strong> Open Pet Food Facts, Open Food Facts, Open Products Facts, UPCitemdb (receive only public barcode numbers), and official US FDA / UK FSA / Canada CFIA recall feeds.</li>
+        <li><strong>Apple App Store &amp; Google Play:</strong> Sign-in authentication (when chosen by you) and in-app purchase processing/verification.</li>
+        <li><strong>Affiliate Shopping Links (Amazon / Chewy):</strong> Tapping an optional "Cleaner Swap" shopping link opens an external retailer website that may contain an affiliate referral tag. External sites follow their own privacy policies.</li>
+        <li><strong>Emergency Links:</strong> Tapping Poison Control hotlines or 24/7 Vet Map opens your device's Phone or Maps app directly. PawGuard AI does not collect or track your GPS location.</li>
+      </ul>
+
+      <h2>5. Data Retention &amp; Account Deletion</h2>
+      <ul>
+        <li><strong>Retention:</strong> Account and synced records are retained while your account is active or as required to verify active store subscriptions and comply with legal/accounting obligations. Infrastructure backups rotate automatically per Supabase provider policies.</li>
+        <li><strong>In-App Deletion:</strong> Open <strong>Pets / Account → Delete Account &amp; All Data</strong> to delete your cloud authentication account (cascading all user-owned cloud records), revoke Apple credentials where supported, and wipe local app data.</li>
+        <li><strong>Web / Email Deletion Request:</strong> See <a href="./delete-account.html">Account Deletion Instructions</a> or email <a href="mailto:khansultan1@gmail.com">khansultan1@gmail.com</a>.</li>
+        <li><strong>Subscriptions:</strong> Deleting your PawGuard account does not automatically cancel an active Apple or Google subscription. Cancel renewals anytime in your Apple ID or Google Play settings.</li>
+      </ul>
+
+      <h2>6. Children's Privacy</h2>
+      <p>PawGuard AI is intended for pet owners and general audiences and is not directed to children under 13 (or the minimum digital-consent age in your jurisdiction). We do not knowingly collect personal information from children. Contact <a href="mailto:khansultan1@gmail.com">khansultan1@gmail.com</a> if you believe a child has submitted personal data and we will delete it promptly.</p>
+
+      <h2>7. Your Privacy Rights</h2>
+      <p>Depending on your location (including the EEA, UK, and California), you may request access, correction, export, or deletion of your data, and withdraw optional permissions (Camera, Photos, Notifications) in your device settings at any time. We do not sell or share personal data for cross-context behavioral advertising.</p>
+
+      <h2>8. Educational Safety Notice</h2>
+      <p>PawGuard AI provides educational pet nutrition and toxicology information only and is not a veterinary clinic, medical device, or substitute for licensed veterinary advice.</p>
+
+      <h2>9. Changes &amp; Contact</h2>
+      <p>We may update this Privacy Policy as features evolve and will update the "Last Updated" date above. For privacy questions or data requests, contact <strong>Sultan Khan</strong> at <a href="mailto:khansultan1@gmail.com">khansultan1@gmail.com</a>.</p>
+    </article>
+  </main>
+  <footer>&copy; 2026 Sultan Khan · PawGuard AI</footer>
+</body>
+</html>
